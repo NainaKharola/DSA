@@ -11,6 +11,7 @@ public:
                 res.push_back(it.first);
             }
         }
+        if(res.size()==0) return {};
         sort(res.begin(),res.end());
         return res;
     }
